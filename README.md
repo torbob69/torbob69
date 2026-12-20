@@ -1,6 +1,6 @@
 # Hi, I'm Nicholas Wilson
 
-**AI/ML | Software Engineer** · Computer Science undergraduate @ BINUS University (GPA 3.92/4.00) · Tangerang, Indonesia
+**AI/ML | Software Engineer** · Computer Science undergraduate.
 
 I build end-to-end software with AI/ML integration, from data cleaning and model benchmarking to deployed APIs and apps.
 
