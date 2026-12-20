@@ -14,12 +14,12 @@ I build end-to-end software with AI/ML integration, from data cleaning and model
 
 ## 🚀 Featured projects
 
-| Project | What it does | Result |
+| Project | What it is | Stack |
 | --- | --- | --- |
-| [**Growpedia**](https://github.com/torbob69/growpedia) | RAG chatbot that answers Growtopia questions from the game's community wiki | Hit rate 72% → 90%, 4.5x faster |
-| [**Cicilin**](https://github.com/torbob69/cicilin) | Lending app that scores credit risk with ML and routes uncertain cases to a human reviewer | ROC-AUC 0.949, macro-F1 0.90 |
-| [**Xentiment**](https://github.com/torbob69/xentiment) | Reads tweets and scores the sentiment toward each person, brand or place mentioned | Macro-F1 0.88 on 300K tweets |
-| [**Growfisher**](https://github.com/torbob69/growfisher) | Custom YOLO26 object detector | Runs on CPU |
+| [**Growpedia**](https://github.com/torbob69/growpedia) | A RAG chatbot that answers Growtopia questions by searching the game's community wiki | Python, PostgreSQL, Hugging Face, FastAPI, Docker |
+| [**Cicilin**](https://github.com/torbob69/cicilin) | A money lending app that scores credit risk with ML and sends uncertain applications to a human reviewer | Python, scikit-learn, FastAPI, MySQL |
+| [**Xentiment**](https://github.com/torbob69/xentiment) | A tool that reads tweets and scores the sentiment toward each person, brand or place they mention | Python, Transformers, FastAPI |
+| [**Growfisher**](https://github.com/torbob69/growfisher) | A desktop tool that watches the Growtopia game window, even when it's covered, and spots fishing events with a custom-trained YOLO model | Python, YOLO, ONNX Runtime, OpenCV, PyTorch |
 
 More on [nicholaswilson.dev](https://nicholaswilson.dev).
 
